@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Hidden Form Example</title>
+	<style>
+		/* Hide the form initially */
+		#myForm {
+			display: none;
+		}
+	</style>
+</head>
+<body>
+
+<h2>Hidden Form Example</h2>
+
+ 
+<a href="#" onclick="showForm()">Show Form</a>
+
+ 
+<div id="myForm">
+	<form>
+		<label>Name:</label>
+		<input type="text" name="name"><br><br>
+		<label>Email:</label>
+		<input type="email" name="email"><br><br>
+		<label>Message:</label>
+		<textarea name="message"></textarea><br><br>
+		<input type="submit" value="Submit">
+	</form>
+</div>
+
+<script>
+	// Function to show the form
+	function showForm() {
+		document.getElementById("myForm").style.display = "block";
+	}
+</script>
+
+</body>
+</html>

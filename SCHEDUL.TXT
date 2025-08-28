@@ -1,0 +1,40 @@
+writting material :
+
+    1:php (4th assignment,3 Question paper) date:23 oct
+    2:DSA (2 practical assignmnet L.L & Queue,1 Theroy assignment) no date
+    3:DSpy (pandas practical assignment) no date
+    4:dbms (2 assignment unit 1st and 2nd)  after viciation
+-----------------------------------------------------------------------------------------------------------
+prepration material :
+    1:LINUX
+            theroy        command
+                75%         user and group command,file & dir command also operation
+                            filter,find,move,copy,print,link,rename.
+                            vi & vim editer,shell Scripting.
+
+    2:dbms 
+        theroy         Querys
+            75%             DML,DDL,DCL,TCL,string handling Function,IN-built Function (agrrgate Function)
+                            keys,Jions,View,Sequence,SubQuary.
+    3:stat 
+        theroy           
+            all defination,Therom,principle.
+        EXample  
+            75 %
+
+    4: S.W DSpy and php 
+            theroy        program
+                75%             75%
+
+    5 :DSA
+        theroy        program
+            85%             90%
+-------------------------------------------------------------------------------------------------------
+                    ****DAILY SCHEDUL****              Time =7 Hours
+theroy :
+        3:30
+REVISION :                            priority
+        1:DSA (PREVIOS & CURRENT)   1:30  & Dbms
+        2:LINUX    40 min     &     php
+        3:SW   just overview and   stat  30 min 
+--------------------------------------------------------------------------------------------------------

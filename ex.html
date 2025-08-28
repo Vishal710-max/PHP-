@@ -1,0 +1,62 @@
+<html>
+    <head><title>ex of form</title>
+      <style>
+        /* Hide the form initially */
+		  #myForm {
+			display: none;
+		}
+      .container {
+        max-width: 400px;
+        margin: 0 auto;
+        padding: 20px;
+        background-color:rgb(255, 149, 0);
+        border-radius: 5px;
+      }
+     </style>
+     </head>
+      <body>
+      <form method="post"action="FORM2.php">
+        <h2>Click on the Link</h2>
+        <a href="#" onclick="showForm()">Show Form</a>
+        <p id="myForm">
+        <div class="container">
+        <marquee><h1>student regestration</h1></marquee>
+        name:  <input type="text" name="name"placeholder="enter the first name"><br><br>
+        father name:  <input type="text"name="fname"placeholder="enter the middal name"><br><br>
+        srname:  <input type="text"name="sname"placeholder="enter the last name"><br><br>
+        age :  <input type="number"name="age"placeholder="Enter the age:"><br><br>
+        adderes:  <input type="textarea"rows="5"cols="4"name="add"placeholder="Enter the Adderes:"><br><br>
+        DOB :  <input type="date"name="dob"><br><br>
+        Email :<textarea name="email"value="email"placeholder="Enter the Email"></textarea><br><br>
+        password :  <input type="password"name="pass"placeholder="Enter the password:"><br><br>
+        Phone No :  <input type="tel" name="phone"placeholder="Enter the Phone NO"><br><br>
+        Gender :
+        male :  <input type="radio"name="abc"value="male">
+        female :  <input type="radio"name="abc"value="female"><br><br>
+        <h3>Select the course:</h3>
+        <select name="dropdown">
+        <option value="course">course</option>        
+          <option value="BSC">BSC</option>
+          <option value="BCA">BCA</option>
+          <option value="BA">BA</option>
+          <option value="Bcom">Bcom</option>
+        </select><br><br>
+        <h2>choice the subject :</h2><br>
+        math :  <input type="checkbox"name="color[]"value="math">
+        bio :  <input type="checkbox"name="color[]"value="bio"><br><br>
+        chemisetry :  <input type="checkbox"name="color[]"value="chemisetry">
+        physcis :  <input type="checkbox"name="color[]"value="physcis"><br>
+        <br><input type="submit"name="submit"value="submit"><br><br>
+        <input type="reset">
+        <!-- <a href="list.html">click</a> -->
+       </form>
+      </p>
+    </div>
+    <script>
+      // Function to show the form
+      function showForm() {
+        document.getElementById("myForm").style.display = "block";
+      }
+    </script>
+    </body>
+</html> 
